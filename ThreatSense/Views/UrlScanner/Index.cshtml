@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "URL Scanner";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-primary fw-bold">ThreatSense – URL Scanner</h2>
+
+    <form method="post" class="input-group mb-3">
+        <input name="inputUrl" class="form-control" placeholder="Enter a suspicious URL..." required />
+        <button class="btn btn-danger fw-bold">Scan</button>
+    </form>
+
+    @if (ViewBag.Verdict != null)
+    {
+        var cssClass = ViewBag.Verdict == "Safe"
+        ? "alert-success"
+        : ViewBag.Verdict == "Medium Risk"
+        ? "alert-warning"
+        : "alert-danger";
+        <div class="alert @cssClass">
+            <strong>@ViewBag.Verdict</strong> – @ViewBag.Reason
+            <br />
+            <small class="text-muted">@ViewBag.InputUrl</small>
+        </div>
+    }
+</div>

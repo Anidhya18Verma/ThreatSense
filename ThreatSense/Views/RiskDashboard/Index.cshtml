@@ -1,0 +1,163 @@
+﻿@model IEnumerable<ThreatSense.Models.RiskEvent>
+
+@{
+    ViewData["Title"] = "Risk Dashboard";
+    // Score and prepared data are passed via ViewBag by controller
+    int score = ViewBag.Score ?? 0;
+    var events = Model ?? Enumerable.Empty<ThreatSense.Models.RiskEvent>();
+    // Chart data provided by controller in ViewBag.ChartData (JSON safe)
+    var chartLabelsJson = ViewBag.ChartLabelsJson ?? "[]";
+    var chartDataJson = ViewBag.ChartDataJson ?? "[]";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<style>
+    .dashboard-card { border-radius: 1rem; box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+    .score-circle { width: 220px; height: 220px; margin: 0 auto; }
+    .event-high { border-left: 4px solid #dc3545; }
+    .event-medium { border-left: 4px solid #ffc107; }
+    .event-low { border-left: 4px solid #198754; }
+    .recommendation { background: linear-gradient(90deg,#f8f9fa,#ffffff); padding:1rem; border-radius:.7rem; }
+</style>
+
+<div class="container my-4">
+    <div class="row g-4">
+        <!-- Score card -->
+        <div class="col-lg-4">
+            <div class="card dashboard-card p-4 text-center">
+                <h4 class="mb-3">Your Risk Score</h4>
+                <div class="score-circle">
+                    <canvas id="scoreGauge"></canvas>
+                </div>
+                <h2 class="mt-3 fw-bold">@score</h2>
+                @{
+                    string status = score < 30 ? "Safe" : score < 70 ? "Moderate Risk" : "High Risk";
+                    string statusClass = score < 30 ? "text-success" : score < 70 ? "text-warning" : "text-danger";
+                }
+                <p class="@statusClass fs-5">@status</p>
+                <small class="text-muted">Lower score = safer digital life</small>
+            </div>
+
+            <div class="card dashboard-card p-3 mt-4">
+                <h5 class="mb-2">Recommendations</h5>
+                <div class="recommendation">
+                    <ul class="mb-0">
+                        @if (score >= 70)
+                        {
+                            <li><strong>Immediate:</strong> Change weak passwords, enable 2FA, and avoid clicking unknown links.</li>
+                        }
+                        else if (score >= 30)
+                        {
+                            <li><strong>Recommended:</strong> Review recent suspicious scans, enable 2FA, and run a password check.</li>
+                        }
+                        else
+                        {
+                            <li><strong>Good job:</strong> Keep practicing safe browsing — consider enabling 2FA if not enabled.</li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Charts and analytics -->
+        <div class="col-lg-8">
+            <div class="card dashboard-card p-3">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="mb-0">Threat Breakdown (recent)</h5>
+                    <small class="text-muted">Counts by type (last 30 events)</small>
+                </div>
+                <canvas id="breakdownChart" height="120"></canvas>
+            </div>
+
+            <div class="card dashboard-card p-3 mt-4">
+                <h5>Recent Risk Events</h5>
+                @if (!events.Any())
+                {
+                    <div class="p-3 text-muted">No suspicious activities detected yet 😊</div>
+                }
+                else
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var e in events)
+                        {
+                            var severity = "low";
+                            if (e.Score >= 20) severity = "high";
+                            else if (e.Score >= 10) severity = "medium";
+
+                            var itemClass = severity == "high" ? "event-high" : severity == "medium" ? "event-medium" : "event-low";
+                            <li class="list-group-item d-flex justify-content-between align-items-start @itemClass">
+                                <div>
+                                    <div class="fw-bold">@e.Description</div>
+                                    <div class="small text-muted">@e.Timestamp.ToLocalTime().ToString("g")</div>
+                                </div>
+                                <div class="text-end">
+                                    <span class="badge @(severity == "high" ? "bg-danger" : severity == "medium" ? "bg-warning text-dark" : "bg-success")">
+                                        @(e.Score >= 0 ? "+" + e.Score : e.Score.ToString())
+                                    </span>
+                                </div>
+                            </li>
+                        }
+                    </ul>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    // Score gauge (doughnut mimic)
+    const ctx = document.getElementById('scoreGauge').getContext('2d');
+    const score = @score;
+    const safeColor = score < 30 ? '#198754' : score < 70 ? '#ffc107' : '#dc3545';
+    const remaining = 100 - score;
+
+    new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+            labels: ['Risk', 'Remaining'],
+            datasets: [{
+                data: [score, remaining],
+                backgroundColor: [safeColor, '#e9ecef'],
+                borderWidth: 0
+            }]
+        },
+        options: {
+            cutout: '75%',
+            rotation: -90,
+            circumference: 180,
+            plugins: {
+                legend: { display: false },
+                tooltip: { enabled: false }
+            }
+        }
+    });
+
+    // Breakdown chart data created in controller and passed as JSON
+    const labels = @Html.Raw(chartLabelsJson);
+    const data = @Html.Raw(chartDataJson);
+
+    const ctx2 = document.getElementById('breakdownChart').getContext('2d');
+    new Chart(ctx2, {
+        type: 'bar',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Events',
+                data: data,
+                backgroundColor: ['#dc3545','#ffc107','#198754','#6f42c1','#0d6efd'],
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false }
+            },
+            scales: {
+                y: { beginAtZero: true }
+            }
+        }
+    });
+</script>

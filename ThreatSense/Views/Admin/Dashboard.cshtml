@@ -1,0 +1,100 @@
+﻿@model ThreatSense.Models.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 fw-bold">Admin Panel</h2>
+
+    <!-- 🧮 Stats Section -->
+    <div class="row mb-4 text-center">
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <h5>Total Users</h5>
+                <h3>@Model.Stats.TotalUsers</h3>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <h5>Emails Scanned</h5>
+                <h3>@Model.Stats.TotalEmailsScanned</h3>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <h5>URLs Scanned</h5>
+                <h3>@Model.Stats.TotalUrlsScanned</h3>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm p-3">
+                <h5>Suspicious Events</h5>
+                <h3 class="text-danger">@Model.Stats.TotalSuspicious</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🚀 Export Report -->
+    <div class="mb-3">
+        <a class="btn btn-success" asp-controller="Admin" asp-action="ExportCsv">📥 Export CSV Report</a>
+    </div>
+
+    <!-- 👥 Users Management Table -->
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>Email</th>
+                    <th>Last Login</th>
+                    <th>Emails Scanned</th>
+                    <th>URLs Scanned</th>
+                    <th>Suspicious</th>
+                    <th style="width: 200px;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Model.Users)
+                {
+                    <tr class="@(user.SuspiciousCount > 3 ? "table-danger" : "")">
+                        <td>@user.Email</td>
+
+                        <td>@(user.LastLogin?.ToString("dd-MM-yyyy HH:mm") ?? "Never")</td>
+
+                        <td>@user.EmailsScanned</td>
+                        <td>@user.UrlsScanned</td>
+
+                        <td class="fw-bold @(user.SuspiciousCount > 0 ? "text-danger" : "text-success")">
+                            @user.SuspiciousCount
+                        </td>
+
+                        <td class="d-flex gap-2">
+
+                            <!-- 🔁 Change Role -->
+                            <form asp-controller="Admin" asp-action="ChangeRole" method="post" class="d-inline">
+                                <input type="hidden" name="userId" value="@user.UserId" />
+                                <select name="role" class="form-select form-select-sm w-auto d-inline">
+                                    <option value="User" selected="@user.Roles.Contains("User")">User</option>
+                                    <option value="Admin" selected="@user.Roles.Contains("Admin")">Admin</option>
+                                </select>
+                                <button type="submit" class="btn btn-sm btn-primary">Change</button>
+                            </form>
+
+                            <!-- ❌ Delete User -->
+                            <form asp-controller="Admin" asp-action="DeleteUser" method="post" class="d-inline">
+                                <input type="hidden" name="userId" value="@user.UserId" />
+                                <button type="submit" class="btn btn-sm btn-danger"
+                                        onclick="return confirm('⚠️ Are you sure you want to delete this user?');">
+                                    Delete
+                                </button>
+                            </form>
+
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,805 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\emailscanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\emailscanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\services\\emailanalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\services\\emailanalyzerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\missiontask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\missiontask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\identityuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\identityuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\dashboardstatsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\dashboardstatsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\adminuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\adminuserviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\controllers\\emailscancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\controllers\\emailscancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\riskevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\riskevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\userriskprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\userriskprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\models\\urlscanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\models\\urlscanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\views\\emailscan\\checkemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\views\\emailscan\\checkemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\views\\urlscanner\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\views\\urlscanner\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\services\\riskscoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\services\\riskscoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\controllers\\urlscannercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\controllers\\urlscannercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\controllers\\riskdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\controllers\\riskdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\views\\riskdashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\views\\riskdashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\services\\urlscannerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\services\\urlscannerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\services\\riskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\services\\riskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124133332_AddLastLoginToAppUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ThreatSense\\Data\\Migrations\\20251124133332_AddLastLoginToAppUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124131750_AddLastLoginColumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ThreatSense\\Data\\Migrations\\20251124131750_AddLastLoginColumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123174719_fixriskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123174719_fixriskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123153019_addtimestamptourlscan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123153019_addtimestamptourlscan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123150141_updateriskeventfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123150141_updateriskeventfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123141906_addmissiontasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123141906_addmissiontasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123141837_updateriskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123141837_updateriskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123133350_addthreatsensetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123133350_addthreatsensetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251123131848_initialidentitysetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251123131848_initialidentitysetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251124150507_fixriskeventschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251124150507_fixriskeventschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251124145246_fixnullablelastlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251124145246_fixnullablelastlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251124133938_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251124133938_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251124125537_removeeventtypeandscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251124125537_removeeventtypeandscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125170918_cleanstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125170918_cleanstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125170505_initclean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125170505_initclean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125165942_initagain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125165942_initagain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125165610_removeseveritycolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125165610_removeseveritycolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125165929_fixsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125165929_fixsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125164945_fixriskscoretable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125164945_fixriskscoretable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|c:\\users\\admin\\source\\repos\\threatsense\\threatsense\\data\\migrations\\20251125164404_removeriskscorefix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0272F43-D45B-479E-B73C-400FFE85C332}|ThreatSense\\ThreatSense.csproj|solutionrelative:threatsense\\data\\migrations\\20251125164404_removeriskscorefix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20251125170918_CleanStart.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125170918_CleanStart.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125170918_CleanStart.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125170918_CleanStart.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125170918_CleanStart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:09:18.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20251125170505_InitClean.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125170505_InitClean.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125170505_InitClean.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125170505_InitClean.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125170505_InitClean.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:05:05.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailScanResult.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\EmailScanResult.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\EmailScanResult.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\EmailScanResult.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\EmailScanResult.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA4wA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:30:23.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IdentityUser.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\IdentityUser.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\IdentityUser.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\IdentityUser.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\IdentityUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:03:34.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MissionTask.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\MissionTask.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\MissionTask.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\MissionTask.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\MissionTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:18:10.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailAnalyzerService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\EmailAnalyzerService.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Services\\EmailAnalyzerService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\EmailAnalyzerService.cs",
+              "RelativeToolTip": "ThreatSense\\Services\\EmailAnalyzerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:39:55.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\appsettings.json",
+              "RelativeDocumentMoniker": "ThreatSense\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\appsettings.json",
+              "RelativeToolTip": "ThreatSense\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T15:21:18.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardStatsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\DashboardStatsViewModel.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\DashboardStatsViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\DashboardStatsViewModel.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\DashboardStatsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:38:48.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminUserViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\AdminUserViewModel.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\AdminUserViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\AdminUserViewModel.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\AdminUserViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:32:17.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\AdminDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:38:30.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:20:02.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:31:36.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmailScanController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\EmailScanController.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Controllers\\EmailScanController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\EmailScanController.cs",
+              "RelativeToolTip": "ThreatSense\\Controllers\\EmailScanController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAmwEEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:30:44.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20251125165942_InitAgain.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125165942_InitAgain.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125165942_InitAgain.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125165942_InitAgain.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125165942_InitAgain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:59:42.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UrlScanResult.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\UrlScanResult.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\UrlScanResult.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\UrlScanResult.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\UrlScanResult.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:29:57.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RiskEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\RiskEvent.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\RiskEvent.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\RiskEvent.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\RiskEvent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:28:56.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20251125165610_RemoveSeverityColumn.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125165610_RemoveSeverityColumn.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125165610_RemoveSeverityColumn.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125165610_RemoveSeverityColumn.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125165610_RemoveSeverityColumn.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:56:10.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20251125165929_FixSync.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125165929_FixSync.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125165929_FixSync.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125165929_FixSync.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125165929_FixSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:59:29.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251125164945_FixRiskScoreTable.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125164945_FixRiskScoreTable.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125164945_FixRiskScoreTable.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125164945_FixRiskScoreTable.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125164945_FixRiskScoreTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:49:45.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20251125164404_RemoveRiskScoreFix.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125164404_RemoveRiskScoreFix.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251125164404_RemoveRiskScoreFix.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251125164404_RemoveRiskScoreFix.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251125164404_RemoveRiskScoreFix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T16:44:04.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRiskProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\UserRiskProfile.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Models\\UserRiskProfile.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Models\\UserRiskProfile.cs",
+              "RelativeToolTip": "ThreatSense\\Models\\UserRiskProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:29:33.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\UrlScanner\\Index.cshtml",
+              "RelativeDocumentMoniker": "ThreatSense\\Views\\UrlScanner\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\UrlScanner\\Index.cshtml",
+              "RelativeToolTip": "ThreatSense\\Views\\UrlScanner\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T14:24:06.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CheckEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\EmailScan\\CheckEmail.cshtml",
+              "RelativeDocumentMoniker": "ThreatSense\\Views\\EmailScan\\CheckEmail.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\EmailScan\\CheckEmail.cshtml",
+              "RelativeToolTip": "ThreatSense\\Views\\EmailScan\\CheckEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T14:31:47.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Program.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Program.cs",
+              "RelativeToolTip": "ThreatSense\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:20:36.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "ThreatSense\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "ThreatSense\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAiwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T18:26:25.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ThreatSense\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAmwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:25:17.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20251124150507_FixRiskEventSchema.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124150507_FixRiskEventSchema.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251124150507_FixRiskEventSchema.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124150507_FixRiskEventSchema.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251124150507_FixRiskEventSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:05:08.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RiskScoreService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\RiskScoreService.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Services\\RiskScoreService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\RiskScoreService.cs",
+              "RelativeToolTip": "ThreatSense\\Services\\RiskScoreService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:48:46.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UrlScannerController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\UrlScannerController.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Controllers\\UrlScannerController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\UrlScannerController.cs",
+              "RelativeToolTip": "ThreatSense\\Controllers\\UrlScannerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:22:40.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RiskDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\RiskDashboardController.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Controllers\\RiskDashboardController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Controllers\\RiskDashboardController.cs",
+              "RelativeToolTip": "ThreatSense\\Controllers\\RiskDashboardController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBEAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:34:00.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "ThreatSense\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "ThreatSense\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T13:46:08.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ThreatSense\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ThreatSense\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T14:36:23.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\RiskDashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ThreatSense\\Views\\RiskDashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Views\\RiskDashboard\\Index.cshtml",
+              "RelativeToolTip": "ThreatSense\\Views\\RiskDashboard\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAuwF8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T14:35:14.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UrlScannerService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\UrlScannerService.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Services\\UrlScannerService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\UrlScannerService.cs",
+              "RelativeToolTip": "ThreatSense\\Services\\UrlScannerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:39:11.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RiskService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\RiskService.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Services\\RiskService.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Services\\RiskService.cs",
+              "RelativeToolTip": "ThreatSense\\Services\\RiskService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwDIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:40:20.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20251124145246_FixNullableLastLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124145246_FixNullableLastLogin.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251124145246_FixNullableLastLogin.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124145246_FixNullableLastLogin.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251124145246_FixNullableLastLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:52:46.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "ThreatSense\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:15:53.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20251124133332_AddLastLoginToAppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124133332_AddLastLoginToAppUser.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251124133332_AddLastLoginToAppUser.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124133332_AddLastLoginToAppUser.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251124133332_AddLastLoginToAppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:33:33.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251124133938_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124133938_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251124133938_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124133938_InitialCreate.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251124133938_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:39:38.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ThreatSense\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ThreatSense\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-24T13:15:33.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251124131750_AddLastLoginColumn.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124131750_AddLastLoginColumn.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251124131750_AddLastLoginColumn.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124131750_AddLastLoginColumn.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251124131750_AddLastLoginColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:17:50.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20251124125537_RemoveEventTypeAndScore.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124125537_RemoveEventTypeAndScore.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251124125537_RemoveEventTypeAndScore.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251124125537_RemoveEventTypeAndScore.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251124125537_RemoveEventTypeAndScore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:55:37.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251123174719_FixRiskModels.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123174719_FixRiskModels.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123174719_FixRiskModels.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123174719_FixRiskModels.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123174719_FixRiskModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:47:20.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20251123153019_AddTimestampToUrlScan.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123153019_AddTimestampToUrlScan.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123153019_AddTimestampToUrlScan.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123153019_AddTimestampToUrlScan.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123153019_AddTimestampToUrlScan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T15:30:19.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20251123150141_UpdateRiskEventFields.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123150141_UpdateRiskEventFields.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123150141_UpdateRiskEventFields.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123150141_UpdateRiskEventFields.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123150141_UpdateRiskEventFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T15:01:41.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20251123141906_AddMissionTasks.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123141906_AddMissionTasks.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123141906_AddMissionTasks.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123141906_AddMissionTasks.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123141906_AddMissionTasks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:19:06.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251123141837_UpdateRiskModels.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123141837_UpdateRiskModels.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123141837_UpdateRiskModels.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123141837_UpdateRiskModels.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123141837_UpdateRiskModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:18:37.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20251123133350_AddThreatSenseTables.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123133350_AddThreatSenseTables.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123133350_AddThreatSenseTables.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123133350_AddThreatSenseTables.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123133350_AddThreatSenseTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:33:50.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251123131848_InitialIdentitySetup.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123131848_InitialIdentitySetup.cs",
+              "RelativeDocumentMoniker": "ThreatSense\\Data\\Migrations\\20251123131848_InitialIdentitySetup.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ThreatSense\\ThreatSense\\Data\\Migrations\\20251123131848_InitialIdentitySetup.cs",
+              "RelativeToolTip": "ThreatSense\\Data\\Migrations\\20251123131848_InitialIdentitySetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:18:48.517Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Email Analyzer";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-3 fw-bold">ThreatSense – Email Scam Detector</h2>
+
+    <form method="post">
+        @Html.AntiForgeryToken()
+
+        <label class="fw-bold">Subject</label>
+        <input name="subject" class="form-control mb-3" required />
+
+        <label class="fw-bold">Email Body</label>
+        <textarea name="body" class="form-control mb-3" rows="5" required></textarea>
+
+        <button type="submit" class="btn btn-danger fw-bold w-100">Analyze Email</button>
+    </form>
+
+    @if (ViewBag.Verdict != null)
+    {
+        <div class="alert mt-4 @(ViewBag.Verdict == "Safe" ? "alert-success" :
+                                                 ViewBag.Verdict == "Suspicious" ? "alert-warning" :
+                                                 "alert-danger")">
+        <strong>@ViewBag.Verdict</strong>
+        <p>@ViewBag.Reason</p>
+    </div>
+        }
+</div>
